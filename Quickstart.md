@@ -79,4 +79,4 @@ pyradox.Date((1444, 1, 1))
 
 #### Structures
 
-`pyradox.struct.Tree`s have been introduced above. They result from any matched brackets that contain at least one equals sign or zero elements. Matched brackets that contain at least one element but no equal sign become `pyradox.struct.List`s instead, which function much like normal `list`s.
+`pyradox.struct.Tree`s have been introduced above. They result from any matched brackets that contain zero elements or at least one equals sign. Matched brackets that contain at least one element but no equal sign become `pyradox.struct.List`s instead, which function much like normal `list`s.
