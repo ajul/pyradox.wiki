@@ -9,4 +9,4 @@ pyradox is a parser for the .txt game files used by Paradox Interactive games. T
 * pyraodx.yml requires PyYAML.
 
 == Documentation ==
-[[Basic parsing]]
+[[Quickstart]]
