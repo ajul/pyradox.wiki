@@ -1,6 +1,6 @@
 == Loading .txt data ==
 
-The most important functions and classes may be imported via the `pyradox` package directly. You can use `pyradox.parse(s)` to parse a string. For example:
+The most important functions and classes may be imported via the <code>pyradox</code> package directly. You can use <code>pyradox.parse(s)</code> to parse a string. For example:
 
 ```
 >>> import pyradox
@@ -20,4 +20,4 @@ consectetur = {
 }
 ```
 
-You can parse from a .txt file using `pyradox.parseFile(filepath)`.
+You can parse from a .txt file using <code>pyradox.parseFile(filepath)</code>.
