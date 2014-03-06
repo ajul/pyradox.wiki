@@ -20,4 +20,4 @@ consectetur = {
 }
 ```
 
-`pyradox.parseFile(filepath)` will read text from a file instead.
+You can parse from a .txt file using `pyradox.parseFile(filepath)`.
