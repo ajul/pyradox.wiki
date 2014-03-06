@@ -24,7 +24,7 @@ You can parse from a .txt file using `pyradox.parseFile(filepath)`.
 
 ### Accessing trees
 
-Trees can be used much like dictionaries; 
+Trees can be used much like dictionaries:
 ```python
 >>> tree['lorem']
 'ipsum'
@@ -38,4 +38,19 @@ consectetur = {
 }
 >>> list(tree.keys())
 ['lorem', 'dolor', 'consectetur']
+```
+
+However, unlike dictionaries they are ordered and may include duplicate keys:
+```python
+>>> tree.append('lorem', 20.0); print(tree)
+lorem = 10.0
+dolor = {
+    sit = arnet
+}
+consectetur = {
+    1 2 3 4 
+}
+lorem = 20.0
+>>> list(tree.findAll('lorem'))
+[10.0, 20.0]
 ```
