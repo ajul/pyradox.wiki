@@ -6,7 +6,7 @@ pyradox is a parser for the .txt game files used by Paradox Interactive games. T
 
 * Unicode-default Python. This includes the default CPython 3, IronPython, and probably Jython, but NOT the default CPython 2.
 * pyradox.worldmap requires PIL (or Pillow).
-* pyraodx.yml requires PyYAML.
+* pyradox.yml requires PyYAML.
 
 == Documentation ==
 [[Quickstart]]
