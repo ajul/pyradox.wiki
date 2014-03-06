@@ -20,7 +20,7 @@ consectetur = {
 }
 ```
 
-You can parse from a .txt file using `pyradox.parseFile(filepath)`.
+You can parse from a .txt file using `pyradox.parseFile(path)`, or iterate over the tree corresponding to the files in a directory using `pyradox.parseDir(path)`.
 
 ### Accessing trees
 
