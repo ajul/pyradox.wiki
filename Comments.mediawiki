@@ -1,4 +1,4 @@
-<code>
+<pre>
 # this is a preComment for key0
 # preComments can have multiple lines
 key0 = value0 # this is a lineComment for key0
@@ -9,5 +9,4 @@ tree = {
     # endComments can have multiple lines
 } # this is a lineComment for a Tree
 # this is an endComment for the top-level Tree
-# endComments can have multiple lines
-</code>
+</pre>
