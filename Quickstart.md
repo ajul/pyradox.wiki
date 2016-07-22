@@ -76,7 +76,3 @@ There is also one special primitive, the `pyradox.primitive.Date`, which results
 pyradox.Date('1444.1.1')
 pyradox.Date((1444, 1, 1))
 ```
-
-#### Structures
-
-`pyradox.struct.Tree`s have been introduced above. They result from any matched brackets that contain zero elements or at least one equals sign. Matched brackets that contain at least one element but no equal sign become `pyradox.struct.List`s instead, which function much like normal `list`s.
